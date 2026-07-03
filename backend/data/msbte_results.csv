@@ -1,0 +1,501 @@
+﻿roll_no,name,username,password,department,semester,subject1,marks1,subject2,marks2,subject3,marks3,subject4,marks4,subject5,marks5,total,percentage,result
+231001,Aarav Sharma,aarav,pass123,Computer Engineering,3,Data Structures,52,DBMS,56,Computer Networks,58,Microprocessor,62,Mathematics,64,292,58.4,Pass
+231002,Diya Sharma,diya002,pass123,Information Technology,4,Java Programming,59,Operating Systems,67,Software Engineering,71,Web Technology,79,Environmental Studies,83,359,71.8,Pass
+231003,Rohan Sharma,rohan003,pass123,Electronics,5,Digital Communication,66,Embedded Systems,78,Control Systems,84,Power Electronics,45,Industrial Management,51,324,64.8,Pass
+231004,Sneha Sharma,sneha004,pass123,Artificial Intelligence,6,Python Programming,73,Cloud Computing,89,Cyber Security,46,AI Fundamentals,62,Statistics,70,340,68,Pass
+231005,Kabir Sharma,kabir005,pass123,Data Science,3,Machine Learning,80,Data Mining,49,Big Data,59,IoT Systems,79,Project Management,89,356,71.2,Pass
+231006,Anaya Sharma,anaya006,pass123,Computer Engineering,4,Data Structures,87,DBMS,60,Computer Networks,72,Microprocessor,45,Mathematics,57,321,64.2,Pass
+231007,Vedant Sharma,vedant007,pass123,Information Technology,5,Java Programming,94,Operating Systems,71,Software Engineering,85,Web Technology,62,Environmental Studies,76,388,77.6,Pass
+231008,Isha Sharma,isha008,pass123,Electronics,6,Digital Communication,50,Embedded Systems,82,Control Systems,47,Power Electronics,79,Industrial Management,95,353,70.6,Pass
+231009,Nikhil Sharma,nikhil009,pass123,Artificial Intelligence,3,Python Programming,57,Cloud Computing,93,Cyber Security,60,AI Fundamentals,45,Statistics,63,318,63.6,Pass
+231010,Mira Sharma,mira010,pass123,Data Science,4,Machine Learning,64,Data Mining,53,Big Data,73,IoT Systems,62,Project Management,82,334,66.8,Pass
+231011,Aditya Sharma,aditya011,pass123,Computer Engineering,5,Data Structures,71,DBMS,64,Computer Networks,86,Microprocessor,79,Mathematics,50,350,70,Pass
+231012,Saanvi Sharma,saanvi012,pass123,Information Technology,6,Java Programming,78,Operating Systems,75,Software Engineering,48,Web Technology,45,Environmental Studies,69,315,63,Pass
+231013,Om Sharma,om013,pass123,Electronics,3,Digital Communication,85,Embedded Systems,86,Control Systems,61,Power Electronics,62,Industrial Management,88,382,76.4,Pass
+231014,Kavya Sharma,kavya014,pass123,Artificial Intelligence,4,Python Programming,92,Cloud Computing,46,Cyber Security,74,AI Fundamentals,79,Statistics,56,347,69.4,Pass
+231015,Yash Sharma,yash015,pass123,Data Science,5,Machine Learning,48,Data Mining,57,Big Data,87,IoT Systems,45,Project Management,75,312,62.4,Pass
+231016,Tara Sharma,tara016,pass123,Computer Engineering,6,Data Structures,55,DBMS,68,Computer Networks,49,Microprocessor,62,Mathematics,94,328,65.6,Pass
+231017,Arjun Sharma,arjun017,pass123,Information Technology,3,Java Programming,62,Operating Systems,79,Software Engineering,62,Web Technology,79,Environmental Studies,62,344,68.8,Pass
+231018,Reva Sharma,reva018,pass123,Electronics,4,Digital Communication,69,Embedded Systems,90,Control Systems,75,Power Electronics,45,Industrial Management,81,360,72,Pass
+231019,Vivaan Sharma,vivaan019,pass123,Artificial Intelligence,5,Python Programming,76,Cloud Computing,50,Cyber Security,88,AI Fundamentals,62,Statistics,49,325,65,Pass
+231020,Myra Sharma,myra020,pass123,Data Science,6,Machine Learning,83,Data Mining,61,Big Data,50,IoT Systems,79,Project Management,68,341,68.2,Pass
+231021,Aarav Patil,aarav021,pass123,Computer Engineering,3,Data Structures,90,DBMS,72,Computer Networks,63,Microprocessor,45,Mathematics,87,357,71.4,Pass
+231022,Diya Patil,diya022,pass123,Information Technology,4,Java Programming,46,Operating Systems,83,Software Engineering,76,Web Technology,62,Environmental Studies,55,322,64.4,Pass
+231023,Rohan Patil,rohan023,pass123,Electronics,5,Digital Communication,53,Embedded Systems,94,Control Systems,89,Power Electronics,79,Industrial Management,74,389,77.8,Pass
+231024,Sneha Patil,sneha024,pass123,Artificial Intelligence,6,Python Programming,60,Cloud Computing,54,Cyber Security,51,AI Fundamentals,45,Statistics,93,303,60.6,Pass
+231025,Kabir Patil,kabir025,pass123,Data Science,3,Machine Learning,67,Data Mining,65,Big Data,64,IoT Systems,62,Project Management,61,319,63.8,Pass
+231026,Anaya Patil,anaya026,pass123,Computer Engineering,4,Data Structures,74,DBMS,76,Computer Networks,77,Microprocessor,79,Mathematics,80,386,77.2,Pass
+231027,Vedant Patil,vedant027,pass123,Information Technology,5,Java Programming,81,Operating Systems,87,Software Engineering,90,Web Technology,45,Environmental Studies,48,351,70.2,Pass
+231028,Isha Patil,isha028,pass123,Electronics,6,Digital Communication,88,Embedded Systems,47,Control Systems,52,Power Electronics,62,Industrial Management,67,316,63.2,Pass
+231029,Nikhil Patil,nikhil029,pass123,Artificial Intelligence,3,Python Programming,95,Cloud Computing,58,Cyber Security,65,AI Fundamentals,79,Statistics,86,383,76.6,Pass
+231030,Mira Patil,mira030,pass123,Data Science,4,Machine Learning,51,Data Mining,69,Big Data,78,IoT Systems,45,Project Management,54,297,59.4,Pass
+231031,Aditya Patil,aditya031,pass123,Computer Engineering,5,Data Structures,58,DBMS,80,Computer Networks,91,Microprocessor,62,Mathematics,73,364,72.8,Pass
+231032,Saanvi Patil,saanvi032,pass123,Information Technology,6,Java Programming,65,Operating Systems,91,Software Engineering,53,Web Technology,79,Environmental Studies,92,380,76,Pass
+231033,Om Patil,om033,pass123,Electronics,3,Digital Communication,72,Embedded Systems,51,Control Systems,66,Power Electronics,45,Industrial Management,60,294,58.8,Pass
+231034,Kavya Patil,kavya034,pass123,Artificial Intelligence,4,Python Programming,79,Cloud Computing,62,Cyber Security,79,AI Fundamentals,62,Statistics,79,361,72.2,Pass
+231035,Yash Patil,yash035,pass123,Data Science,5,Machine Learning,86,Data Mining,73,Big Data,92,IoT Systems,79,Project Management,47,377,75.4,Pass
+231036,Tara Patil,tara036,pass123,Computer Engineering,6,Data Structures,93,DBMS,84,Computer Networks,54,Microprocessor,45,Mathematics,66,342,68.4,Pass
+231037,Arjun Patil,arjun037,pass123,Information Technology,3,Java Programming,49,Operating Systems,95,Software Engineering,67,Web Technology,62,Environmental Studies,85,358,71.6,Pass
+231038,Reva Patil,reva038,pass123,Electronics,4,Digital Communication,56,Embedded Systems,55,Control Systems,80,Power Electronics,79,Industrial Management,53,323,64.6,Pass
+231039,Vivaan Patil,vivaan039,pass123,Artificial Intelligence,5,Python Programming,63,Cloud Computing,66,Cyber Security,93,AI Fundamentals,45,Statistics,72,339,67.8,Pass
+231040,Myra Patil,myra040,pass123,Data Science,6,Machine Learning,70,Data Mining,77,Big Data,55,IoT Systems,62,Project Management,91,355,71,Pass
+231041,Aarav Mehta,aarav041,pass123,Computer Engineering,3,Data Structures,77,DBMS,88,Computer Networks,68,Microprocessor,79,Mathematics,59,371,74.2,Pass
+231042,Diya Mehta,diya042,pass123,Information Technology,4,Java Programming,84,Operating Systems,48,Software Engineering,81,Web Technology,45,Environmental Studies,78,336,67.2,Pass
+231043,Rohan Mehta,rohan043,pass123,Electronics,5,Digital Communication,91,Embedded Systems,59,Control Systems,94,Power Electronics,62,Industrial Management,46,352,70.4,Pass
+231044,Sneha Mehta,sneha044,pass123,Artificial Intelligence,6,Python Programming,47,Cloud Computing,70,Cyber Security,56,AI Fundamentals,79,Statistics,65,317,63.4,Pass
+231045,Kabir Mehta,kabir045,pass123,Data Science,3,Machine Learning,54,Data Mining,81,Big Data,69,IoT Systems,45,Project Management,84,333,66.6,Pass
+231046,Anaya Mehta,anaya046,pass123,Computer Engineering,4,Data Structures,61,DBMS,92,Computer Networks,82,Microprocessor,62,Mathematics,52,349,69.8,Pass
+231047,Vedant Mehta,vedant047,pass123,Information Technology,5,Java Programming,68,Operating Systems,52,Software Engineering,95,Web Technology,79,Environmental Studies,71,365,73,Pass
+231048,Isha Mehta,isha048,pass123,Electronics,6,Digital Communication,75,Embedded Systems,63,Control Systems,57,Power Electronics,45,Industrial Management,90,330,66,Pass
+231049,Nikhil Mehta,nikhil049,pass123,Artificial Intelligence,3,Python Programming,82,Cloud Computing,74,Cyber Security,70,AI Fundamentals,62,Statistics,58,346,69.2,Pass
+231050,Mira Mehta,mira050,pass123,Data Science,4,Machine Learning,89,Data Mining,85,Big Data,83,IoT Systems,79,Project Management,77,413,82.6,Pass
+231051,Aditya Mehta,aditya051,pass123,Computer Engineering,5,Data Structures,45,DBMS,45,Computer Networks,45,Microprocessor,45,Mathematics,45,225,45,Pass
+231052,Saanvi Mehta,saanvi052,pass123,Information Technology,6,Java Programming,52,Operating Systems,56,Software Engineering,58,Web Technology,62,Environmental Studies,64,292,58.4,Pass
+231053,Om Mehta,om053,pass123,Electronics,3,Digital Communication,59,Embedded Systems,67,Control Systems,71,Power Electronics,79,Industrial Management,83,359,71.8,Pass
+231054,Kavya Mehta,kavya054,pass123,Artificial Intelligence,4,Python Programming,66,Cloud Computing,78,Cyber Security,84,AI Fundamentals,45,Statistics,51,324,64.8,Pass
+231055,Yash Mehta,yash055,pass123,Data Science,5,Machine Learning,73,Data Mining,89,Big Data,46,IoT Systems,62,Project Management,70,340,68,Pass
+231056,Tara Mehta,tara056,pass123,Computer Engineering,6,Data Structures,80,DBMS,49,Computer Networks,59,Microprocessor,79,Mathematics,89,356,71.2,Pass
+231057,Arjun Mehta,arjun057,pass123,Information Technology,3,Java Programming,87,Operating Systems,60,Software Engineering,72,Web Technology,45,Environmental Studies,57,321,64.2,Pass
+231058,Reva Mehta,reva058,pass123,Electronics,4,Digital Communication,94,Embedded Systems,71,Control Systems,85,Power Electronics,62,Industrial Management,76,388,77.6,Pass
+231059,Vivaan Mehta,vivaan059,pass123,Artificial Intelligence,5,Python Programming,50,Cloud Computing,82,Cyber Security,47,AI Fundamentals,79,Statistics,95,353,70.6,Pass
+231060,Myra Mehta,myra060,pass123,Data Science,6,Machine Learning,57,Data Mining,93,Big Data,60,IoT Systems,45,Project Management,63,318,63.6,Pass
+231061,Aarav Joshi,aarav061,pass123,Computer Engineering,3,Data Structures,64,DBMS,53,Computer Networks,73,Microprocessor,62,Mathematics,82,334,66.8,Pass
+231062,Diya Joshi,diya062,pass123,Information Technology,4,Java Programming,71,Operating Systems,64,Software Engineering,86,Web Technology,79,Environmental Studies,50,350,70,Pass
+231063,Rohan Joshi,rohan063,pass123,Electronics,5,Digital Communication,78,Embedded Systems,75,Control Systems,48,Power Electronics,45,Industrial Management,69,315,63,Pass
+231064,Sneha Joshi,sneha064,pass123,Artificial Intelligence,6,Python Programming,85,Cloud Computing,86,Cyber Security,61,AI Fundamentals,62,Statistics,88,382,76.4,Pass
+231065,Kabir Joshi,kabir065,pass123,Data Science,3,Machine Learning,92,Data Mining,46,Big Data,74,IoT Systems,79,Project Management,56,347,69.4,Pass
+231066,Anaya Joshi,anaya066,pass123,Computer Engineering,4,Data Structures,48,DBMS,57,Computer Networks,87,Microprocessor,45,Mathematics,75,312,62.4,Pass
+231067,Vedant Joshi,vedant067,pass123,Information Technology,5,Java Programming,55,Operating Systems,68,Software Engineering,49,Web Technology,62,Environmental Studies,94,328,65.6,Pass
+231068,Isha Joshi,isha068,pass123,Electronics,6,Digital Communication,62,Embedded Systems,79,Control Systems,62,Power Electronics,79,Industrial Management,62,344,68.8,Pass
+231069,Nikhil Joshi,nikhil069,pass123,Artificial Intelligence,3,Python Programming,69,Cloud Computing,90,Cyber Security,75,AI Fundamentals,45,Statistics,81,360,72,Pass
+231070,Mira Joshi,mira070,pass123,Data Science,4,Machine Learning,76,Data Mining,50,Big Data,88,IoT Systems,62,Project Management,49,325,65,Pass
+231071,Aditya Joshi,aditya071,pass123,Computer Engineering,5,Data Structures,83,DBMS,61,Computer Networks,50,Microprocessor,79,Mathematics,68,341,68.2,Pass
+231072,Saanvi Joshi,saanvi072,pass123,Information Technology,6,Java Programming,90,Operating Systems,72,Software Engineering,63,Web Technology,45,Environmental Studies,87,357,71.4,Pass
+231073,Om Joshi,om073,pass123,Electronics,3,Digital Communication,46,Embedded Systems,83,Control Systems,76,Power Electronics,62,Industrial Management,55,322,64.4,Pass
+231074,Kavya Joshi,kavya074,pass123,Artificial Intelligence,4,Python Programming,53,Cloud Computing,94,Cyber Security,89,AI Fundamentals,79,Statistics,74,389,77.8,Pass
+231075,Yash Joshi,yash075,pass123,Data Science,5,Machine Learning,60,Data Mining,54,Big Data,51,IoT Systems,45,Project Management,93,303,60.6,Pass
+231076,Tara Joshi,tara076,pass123,Computer Engineering,6,Data Structures,67,DBMS,65,Computer Networks,64,Microprocessor,62,Mathematics,61,319,63.8,Pass
+231077,Arjun Joshi,arjun077,pass123,Information Technology,3,Java Programming,74,Operating Systems,76,Software Engineering,77,Web Technology,79,Environmental Studies,80,386,77.2,Pass
+231078,Reva Joshi,reva078,pass123,Electronics,4,Digital Communication,81,Embedded Systems,87,Control Systems,90,Power Electronics,45,Industrial Management,48,351,70.2,Pass
+231079,Vivaan Joshi,vivaan079,pass123,Artificial Intelligence,5,Python Programming,88,Cloud Computing,47,Cyber Security,52,AI Fundamentals,62,Statistics,67,316,63.2,Pass
+231080,Myra Joshi,myra080,pass123,Data Science,6,Machine Learning,95,Data Mining,58,Big Data,65,IoT Systems,79,Project Management,86,383,76.6,Pass
+231081,Aarav Khan,aarav081,pass123,Computer Engineering,3,Data Structures,51,DBMS,69,Computer Networks,78,Microprocessor,45,Mathematics,54,297,59.4,Pass
+231082,Diya Khan,diya082,pass123,Information Technology,4,Java Programming,58,Operating Systems,80,Software Engineering,91,Web Technology,62,Environmental Studies,73,364,72.8,Pass
+231083,Rohan Khan,rohan083,pass123,Electronics,5,Digital Communication,65,Embedded Systems,91,Control Systems,53,Power Electronics,79,Industrial Management,92,380,76,Pass
+231084,Sneha Khan,sneha084,pass123,Artificial Intelligence,6,Python Programming,72,Cloud Computing,51,Cyber Security,66,AI Fundamentals,45,Statistics,60,294,58.8,Pass
+231085,Kabir Khan,kabir085,pass123,Data Science,3,Machine Learning,79,Data Mining,62,Big Data,79,IoT Systems,62,Project Management,79,361,72.2,Pass
+231086,Anaya Khan,anaya086,pass123,Computer Engineering,4,Data Structures,86,DBMS,73,Computer Networks,92,Microprocessor,79,Mathematics,47,377,75.4,Pass
+231087,Vedant Khan,vedant087,pass123,Information Technology,5,Java Programming,93,Operating Systems,84,Software Engineering,54,Web Technology,45,Environmental Studies,66,342,68.4,Pass
+231088,Isha Khan,isha088,pass123,Electronics,6,Digital Communication,49,Embedded Systems,95,Control Systems,67,Power Electronics,62,Industrial Management,85,358,71.6,Pass
+231089,Nikhil Khan,nikhil089,pass123,Artificial Intelligence,3,Python Programming,56,Cloud Computing,55,Cyber Security,80,AI Fundamentals,79,Statistics,53,323,64.6,Pass
+231090,Mira Khan,mira090,pass123,Data Science,4,Machine Learning,63,Data Mining,66,Big Data,93,IoT Systems,45,Project Management,72,339,67.8,Pass
+231091,Aditya Khan,aditya091,pass123,Computer Engineering,5,Data Structures,70,DBMS,77,Computer Networks,55,Microprocessor,62,Mathematics,91,355,71,Pass
+231092,Saanvi Khan,saanvi092,pass123,Information Technology,6,Java Programming,77,Operating Systems,88,Software Engineering,68,Web Technology,79,Environmental Studies,59,371,74.2,Pass
+231093,Om Khan,om093,pass123,Electronics,3,Digital Communication,84,Embedded Systems,48,Control Systems,81,Power Electronics,45,Industrial Management,78,336,67.2,Pass
+231094,Kavya Khan,kavya094,pass123,Artificial Intelligence,4,Python Programming,91,Cloud Computing,59,Cyber Security,94,AI Fundamentals,62,Statistics,46,352,70.4,Pass
+231095,Yash Khan,yash095,pass123,Data Science,5,Machine Learning,47,Data Mining,70,Big Data,56,IoT Systems,79,Project Management,65,317,63.4,Pass
+231096,Tara Khan,tara096,pass123,Computer Engineering,6,Data Structures,54,DBMS,81,Computer Networks,69,Microprocessor,45,Mathematics,84,333,66.6,Pass
+231097,Arjun Khan,arjun097,pass123,Information Technology,3,Java Programming,61,Operating Systems,92,Software Engineering,82,Web Technology,62,Environmental Studies,52,349,69.8,Pass
+231098,Reva Khan,reva098,pass123,Electronics,4,Digital Communication,68,Embedded Systems,52,Control Systems,95,Power Electronics,79,Industrial Management,71,365,73,Pass
+231099,Vivaan Khan,vivaan099,pass123,Artificial Intelligence,5,Python Programming,75,Cloud Computing,63,Cyber Security,57,AI Fundamentals,45,Statistics,90,330,66,Pass
+231100,Myra Khan,myra100,pass123,Data Science,6,Machine Learning,82,Data Mining,74,Big Data,70,IoT Systems,62,Project Management,58,346,69.2,Pass
+231101,Aarav Deshmukh,aarav101,pass123,Computer Engineering,3,Data Structures,89,DBMS,85,Computer Networks,83,Microprocessor,79,Mathematics,77,413,82.6,Pass
+231102,Diya Deshmukh,diya102,pass123,Information Technology,4,Java Programming,45,Operating Systems,45,Software Engineering,45,Web Technology,45,Environmental Studies,45,225,45,Pass
+231103,Rohan Deshmukh,rohan103,pass123,Electronics,5,Digital Communication,52,Embedded Systems,56,Control Systems,58,Power Electronics,62,Industrial Management,64,292,58.4,Pass
+231104,Sneha Deshmukh,sneha104,pass123,Artificial Intelligence,6,Python Programming,59,Cloud Computing,67,Cyber Security,71,AI Fundamentals,79,Statistics,83,359,71.8,Pass
+231105,Kabir Deshmukh,kabir105,pass123,Data Science,3,Machine Learning,66,Data Mining,78,Big Data,84,IoT Systems,45,Project Management,51,324,64.8,Pass
+231106,Anaya Deshmukh,anaya106,pass123,Computer Engineering,4,Data Structures,73,DBMS,89,Computer Networks,46,Microprocessor,62,Mathematics,70,340,68,Pass
+231107,Vedant Deshmukh,vedant107,pass123,Information Technology,5,Java Programming,80,Operating Systems,49,Software Engineering,59,Web Technology,79,Environmental Studies,89,356,71.2,Pass
+231108,Isha Deshmukh,isha108,pass123,Electronics,6,Digital Communication,87,Embedded Systems,60,Control Systems,72,Power Electronics,45,Industrial Management,57,321,64.2,Pass
+231109,Nikhil Deshmukh,nikhil109,pass123,Artificial Intelligence,3,Python Programming,94,Cloud Computing,71,Cyber Security,85,AI Fundamentals,62,Statistics,76,388,77.6,Pass
+231110,Mira Deshmukh,mira110,pass123,Data Science,4,Machine Learning,50,Data Mining,82,Big Data,47,IoT Systems,79,Project Management,95,353,70.6,Pass
+231111,Aditya Deshmukh,aditya111,pass123,Computer Engineering,5,Data Structures,57,DBMS,93,Computer Networks,60,Microprocessor,45,Mathematics,63,318,63.6,Pass
+231112,Saanvi Deshmukh,saanvi112,pass123,Information Technology,6,Java Programming,64,Operating Systems,53,Software Engineering,73,Web Technology,62,Environmental Studies,82,334,66.8,Pass
+231113,Om Deshmukh,om113,pass123,Electronics,3,Digital Communication,71,Embedded Systems,64,Control Systems,86,Power Electronics,79,Industrial Management,50,350,70,Pass
+231114,Kavya Deshmukh,kavya114,pass123,Artificial Intelligence,4,Python Programming,78,Cloud Computing,75,Cyber Security,48,AI Fundamentals,45,Statistics,69,315,63,Pass
+231115,Yash Deshmukh,yash115,pass123,Data Science,5,Machine Learning,85,Data Mining,86,Big Data,61,IoT Systems,62,Project Management,88,382,76.4,Pass
+231116,Tara Deshmukh,tara116,pass123,Computer Engineering,6,Data Structures,92,DBMS,46,Computer Networks,74,Microprocessor,79,Mathematics,56,347,69.4,Pass
+231117,Arjun Deshmukh,arjun117,pass123,Information Technology,3,Java Programming,48,Operating Systems,57,Software Engineering,87,Web Technology,45,Environmental Studies,75,312,62.4,Pass
+231118,Reva Deshmukh,reva118,pass123,Electronics,4,Digital Communication,55,Embedded Systems,68,Control Systems,49,Power Electronics,62,Industrial Management,94,328,65.6,Pass
+231119,Vivaan Deshmukh,vivaan119,pass123,Artificial Intelligence,5,Python Programming,62,Cloud Computing,79,Cyber Security,62,AI Fundamentals,79,Statistics,62,344,68.8,Pass
+231120,Myra Deshmukh,myra120,pass123,Data Science,6,Machine Learning,69,Data Mining,90,Big Data,75,IoT Systems,45,Project Management,81,360,72,Pass
+231121,Aarav Kulkarni,aarav121,pass123,Computer Engineering,3,Data Structures,76,DBMS,50,Computer Networks,88,Microprocessor,62,Mathematics,49,325,65,Pass
+231122,Diya Kulkarni,diya122,pass123,Information Technology,4,Java Programming,83,Operating Systems,61,Software Engineering,50,Web Technology,79,Environmental Studies,68,341,68.2,Pass
+231123,Rohan Kulkarni,rohan123,pass123,Electronics,5,Digital Communication,90,Embedded Systems,72,Control Systems,63,Power Electronics,45,Industrial Management,87,357,71.4,Pass
+231124,Sneha Kulkarni,sneha124,pass123,Artificial Intelligence,6,Python Programming,46,Cloud Computing,83,Cyber Security,76,AI Fundamentals,62,Statistics,55,322,64.4,Pass
+231125,Kabir Kulkarni,kabir125,pass123,Data Science,3,Machine Learning,53,Data Mining,94,Big Data,89,IoT Systems,79,Project Management,74,389,77.8,Pass
+231126,Anaya Kulkarni,anaya126,pass123,Computer Engineering,4,Data Structures,60,DBMS,54,Computer Networks,51,Microprocessor,45,Mathematics,93,303,60.6,Pass
+231127,Vedant Kulkarni,vedant127,pass123,Information Technology,5,Java Programming,67,Operating Systems,65,Software Engineering,64,Web Technology,62,Environmental Studies,61,319,63.8,Pass
+231128,Isha Kulkarni,isha128,pass123,Electronics,6,Digital Communication,74,Embedded Systems,76,Control Systems,77,Power Electronics,79,Industrial Management,80,386,77.2,Pass
+231129,Nikhil Kulkarni,nikhil129,pass123,Artificial Intelligence,3,Python Programming,81,Cloud Computing,87,Cyber Security,90,AI Fundamentals,45,Statistics,48,351,70.2,Pass
+231130,Mira Kulkarni,mira130,pass123,Data Science,4,Machine Learning,88,Data Mining,47,Big Data,52,IoT Systems,62,Project Management,67,316,63.2,Pass
+231131,Aditya Kulkarni,aditya131,pass123,Computer Engineering,5,Data Structures,95,DBMS,58,Computer Networks,65,Microprocessor,79,Mathematics,86,383,76.6,Pass
+231132,Saanvi Kulkarni,saanvi132,pass123,Information Technology,6,Java Programming,51,Operating Systems,69,Software Engineering,78,Web Technology,45,Environmental Studies,54,297,59.4,Pass
+231133,Om Kulkarni,om133,pass123,Electronics,3,Digital Communication,58,Embedded Systems,80,Control Systems,91,Power Electronics,62,Industrial Management,73,364,72.8,Pass
+231134,Kavya Kulkarni,kavya134,pass123,Artificial Intelligence,4,Python Programming,65,Cloud Computing,91,Cyber Security,53,AI Fundamentals,79,Statistics,92,380,76,Pass
+231135,Yash Kulkarni,yash135,pass123,Data Science,5,Machine Learning,72,Data Mining,51,Big Data,66,IoT Systems,45,Project Management,60,294,58.8,Pass
+231136,Tara Kulkarni,tara136,pass123,Computer Engineering,6,Data Structures,79,DBMS,62,Computer Networks,79,Microprocessor,62,Mathematics,79,361,72.2,Pass
+231137,Arjun Kulkarni,arjun137,pass123,Information Technology,3,Java Programming,86,Operating Systems,73,Software Engineering,92,Web Technology,79,Environmental Studies,47,377,75.4,Pass
+231138,Reva Kulkarni,reva138,pass123,Electronics,4,Digital Communication,93,Embedded Systems,84,Control Systems,54,Power Electronics,45,Industrial Management,66,342,68.4,Pass
+231139,Vivaan Kulkarni,vivaan139,pass123,Artificial Intelligence,5,Python Programming,49,Cloud Computing,95,Cyber Security,67,AI Fundamentals,62,Statistics,85,358,71.6,Pass
+231140,Myra Kulkarni,myra140,pass123,Data Science,6,Machine Learning,56,Data Mining,55,Big Data,80,IoT Systems,79,Project Management,53,323,64.6,Pass
+231141,Aarav Nair,aarav141,pass123,Computer Engineering,3,Data Structures,63,DBMS,66,Computer Networks,93,Microprocessor,45,Mathematics,72,339,67.8,Pass
+231142,Diya Nair,diya142,pass123,Information Technology,4,Java Programming,70,Operating Systems,77,Software Engineering,55,Web Technology,62,Environmental Studies,91,355,71,Pass
+231143,Rohan Nair,rohan143,pass123,Electronics,5,Digital Communication,77,Embedded Systems,88,Control Systems,68,Power Electronics,79,Industrial Management,59,371,74.2,Pass
+231144,Sneha Nair,sneha144,pass123,Artificial Intelligence,6,Python Programming,84,Cloud Computing,48,Cyber Security,81,AI Fundamentals,45,Statistics,78,336,67.2,Pass
+231145,Kabir Nair,kabir145,pass123,Data Science,3,Machine Learning,91,Data Mining,59,Big Data,94,IoT Systems,62,Project Management,46,352,70.4,Pass
+231146,Anaya Nair,anaya146,pass123,Computer Engineering,4,Data Structures,47,DBMS,70,Computer Networks,56,Microprocessor,79,Mathematics,65,317,63.4,Pass
+231147,Vedant Nair,vedant147,pass123,Information Technology,5,Java Programming,54,Operating Systems,81,Software Engineering,69,Web Technology,45,Environmental Studies,84,333,66.6,Pass
+231148,Isha Nair,isha148,pass123,Electronics,6,Digital Communication,61,Embedded Systems,92,Control Systems,82,Power Electronics,62,Industrial Management,52,349,69.8,Pass
+231149,Nikhil Nair,nikhil149,pass123,Artificial Intelligence,3,Python Programming,68,Cloud Computing,52,Cyber Security,95,AI Fundamentals,79,Statistics,71,365,73,Pass
+231150,Mira Nair,mira150,pass123,Data Science,4,Machine Learning,75,Data Mining,63,Big Data,57,IoT Systems,45,Project Management,90,330,66,Pass
+231151,Aditya Nair,aditya151,pass123,Computer Engineering,5,Data Structures,82,DBMS,74,Computer Networks,70,Microprocessor,62,Mathematics,58,346,69.2,Pass
+231152,Saanvi Nair,saanvi152,pass123,Information Technology,6,Java Programming,89,Operating Systems,85,Software Engineering,83,Web Technology,79,Environmental Studies,77,413,82.6,Pass
+231153,Om Nair,om153,pass123,Electronics,3,Digital Communication,45,Embedded Systems,45,Control Systems,45,Power Electronics,45,Industrial Management,45,225,45,Pass
+231154,Kavya Nair,kavya154,pass123,Artificial Intelligence,4,Python Programming,52,Cloud Computing,56,Cyber Security,58,AI Fundamentals,62,Statistics,64,292,58.4,Pass
+231155,Yash Nair,yash155,pass123,Data Science,5,Machine Learning,59,Data Mining,67,Big Data,71,IoT Systems,79,Project Management,83,359,71.8,Pass
+231156,Tara Nair,tara156,pass123,Computer Engineering,6,Data Structures,66,DBMS,78,Computer Networks,84,Microprocessor,45,Mathematics,51,324,64.8,Pass
+231157,Arjun Nair,arjun157,pass123,Information Technology,3,Java Programming,73,Operating Systems,89,Software Engineering,46,Web Technology,62,Environmental Studies,70,340,68,Pass
+231158,Reva Nair,reva158,pass123,Electronics,4,Digital Communication,80,Embedded Systems,49,Control Systems,59,Power Electronics,79,Industrial Management,89,356,71.2,Pass
+231159,Vivaan Nair,vivaan159,pass123,Artificial Intelligence,5,Python Programming,87,Cloud Computing,60,Cyber Security,72,AI Fundamentals,45,Statistics,57,321,64.2,Pass
+231160,Myra Nair,myra160,pass123,Data Science,6,Machine Learning,94,Data Mining,71,Big Data,85,IoT Systems,62,Project Management,76,388,77.6,Pass
+231161,Aarav Rao,aarav161,pass123,Computer Engineering,3,Data Structures,50,DBMS,82,Computer Networks,47,Microprocessor,79,Mathematics,95,353,70.6,Pass
+231162,Diya Rao,diya162,pass123,Information Technology,4,Java Programming,57,Operating Systems,93,Software Engineering,60,Web Technology,45,Environmental Studies,63,318,63.6,Pass
+231163,Rohan Rao,rohan163,pass123,Electronics,5,Digital Communication,64,Embedded Systems,53,Control Systems,73,Power Electronics,62,Industrial Management,82,334,66.8,Pass
+231164,Sneha Rao,sneha164,pass123,Artificial Intelligence,6,Python Programming,71,Cloud Computing,64,Cyber Security,86,AI Fundamentals,79,Statistics,50,350,70,Pass
+231165,Kabir Rao,kabir165,pass123,Data Science,3,Machine Learning,78,Data Mining,75,Big Data,48,IoT Systems,45,Project Management,69,315,63,Pass
+231166,Anaya Rao,anaya166,pass123,Computer Engineering,4,Data Structures,85,DBMS,86,Computer Networks,61,Microprocessor,62,Mathematics,88,382,76.4,Pass
+231167,Vedant Rao,vedant167,pass123,Information Technology,5,Java Programming,92,Operating Systems,46,Software Engineering,74,Web Technology,79,Environmental Studies,56,347,69.4,Pass
+231168,Isha Rao,isha168,pass123,Electronics,6,Digital Communication,48,Embedded Systems,57,Control Systems,87,Power Electronics,45,Industrial Management,75,312,62.4,Pass
+231169,Nikhil Rao,nikhil169,pass123,Artificial Intelligence,3,Python Programming,55,Cloud Computing,68,Cyber Security,49,AI Fundamentals,62,Statistics,94,328,65.6,Pass
+231170,Mira Rao,mira170,pass123,Data Science,4,Machine Learning,62,Data Mining,79,Big Data,62,IoT Systems,79,Project Management,62,344,68.8,Pass
+231171,Aditya Rao,aditya171,pass123,Computer Engineering,5,Data Structures,69,DBMS,90,Computer Networks,75,Microprocessor,45,Mathematics,81,360,72,Pass
+231172,Saanvi Rao,saanvi172,pass123,Information Technology,6,Java Programming,76,Operating Systems,50,Software Engineering,88,Web Technology,62,Environmental Studies,49,325,65,Pass
+231173,Om Rao,om173,pass123,Electronics,3,Digital Communication,83,Embedded Systems,61,Control Systems,50,Power Electronics,79,Industrial Management,68,341,68.2,Pass
+231174,Kavya Rao,kavya174,pass123,Artificial Intelligence,4,Python Programming,90,Cloud Computing,72,Cyber Security,63,AI Fundamentals,45,Statistics,87,357,71.4,Pass
+231175,Yash Rao,yash175,pass123,Data Science,5,Machine Learning,46,Data Mining,83,Big Data,76,IoT Systems,62,Project Management,55,322,64.4,Pass
+231176,Tara Rao,tara176,pass123,Computer Engineering,6,Data Structures,53,DBMS,94,Computer Networks,89,Microprocessor,79,Mathematics,74,389,77.8,Pass
+231177,Arjun Rao,arjun177,pass123,Information Technology,3,Java Programming,60,Operating Systems,54,Software Engineering,51,Web Technology,45,Environmental Studies,93,303,60.6,Pass
+231178,Reva Rao,reva178,pass123,Electronics,4,Digital Communication,67,Embedded Systems,65,Control Systems,64,Power Electronics,62,Industrial Management,61,319,63.8,Pass
+231179,Vivaan Rao,vivaan179,pass123,Artificial Intelligence,5,Python Programming,74,Cloud Computing,76,Cyber Security,77,AI Fundamentals,79,Statistics,80,386,77.2,Pass
+231180,Myra Rao,myra180,pass123,Data Science,6,Machine Learning,81,Data Mining,87,Big Data,90,IoT Systems,45,Project Management,48,351,70.2,Pass
+231181,Aarav Pillai,aarav181,pass123,Computer Engineering,3,Data Structures,88,DBMS,47,Computer Networks,52,Microprocessor,62,Mathematics,67,316,63.2,Pass
+231182,Diya Pillai,diya182,pass123,Information Technology,4,Java Programming,95,Operating Systems,58,Software Engineering,65,Web Technology,79,Environmental Studies,86,383,76.6,Pass
+231183,Rohan Pillai,rohan183,pass123,Electronics,5,Digital Communication,51,Embedded Systems,69,Control Systems,78,Power Electronics,45,Industrial Management,54,297,59.4,Pass
+231184,Sneha Pillai,sneha184,pass123,Artificial Intelligence,6,Python Programming,58,Cloud Computing,80,Cyber Security,91,AI Fundamentals,62,Statistics,73,364,72.8,Pass
+231185,Kabir Pillai,kabir185,pass123,Data Science,3,Machine Learning,65,Data Mining,91,Big Data,53,IoT Systems,79,Project Management,92,380,76,Pass
+231186,Anaya Pillai,anaya186,pass123,Computer Engineering,4,Data Structures,72,DBMS,51,Computer Networks,66,Microprocessor,45,Mathematics,60,294,58.8,Pass
+231187,Vedant Pillai,vedant187,pass123,Information Technology,5,Java Programming,79,Operating Systems,62,Software Engineering,79,Web Technology,62,Environmental Studies,79,361,72.2,Pass
+231188,Isha Pillai,isha188,pass123,Electronics,6,Digital Communication,86,Embedded Systems,73,Control Systems,92,Power Electronics,79,Industrial Management,47,377,75.4,Pass
+231189,Nikhil Pillai,nikhil189,pass123,Artificial Intelligence,3,Python Programming,93,Cloud Computing,84,Cyber Security,54,AI Fundamentals,45,Statistics,66,342,68.4,Pass
+231190,Mira Pillai,mira190,pass123,Data Science,4,Machine Learning,49,Data Mining,95,Big Data,67,IoT Systems,62,Project Management,85,358,71.6,Pass
+231191,Aditya Pillai,aditya191,pass123,Computer Engineering,5,Data Structures,56,DBMS,55,Computer Networks,80,Microprocessor,79,Mathematics,53,323,64.6,Pass
+231192,Saanvi Pillai,saanvi192,pass123,Information Technology,6,Java Programming,63,Operating Systems,66,Software Engineering,93,Web Technology,45,Environmental Studies,72,339,67.8,Pass
+231193,Om Pillai,om193,pass123,Electronics,3,Digital Communication,70,Embedded Systems,77,Control Systems,55,Power Electronics,62,Industrial Management,91,355,71,Pass
+231194,Kavya Pillai,kavya194,pass123,Artificial Intelligence,4,Python Programming,77,Cloud Computing,88,Cyber Security,68,AI Fundamentals,79,Statistics,59,371,74.2,Pass
+231195,Yash Pillai,yash195,pass123,Data Science,5,Machine Learning,84,Data Mining,48,Big Data,81,IoT Systems,45,Project Management,78,336,67.2,Pass
+231196,Tara Pillai,tara196,pass123,Computer Engineering,6,Data Structures,91,DBMS,59,Computer Networks,94,Microprocessor,62,Mathematics,46,352,70.4,Pass
+231197,Arjun Pillai,arjun197,pass123,Information Technology,3,Java Programming,47,Operating Systems,70,Software Engineering,56,Web Technology,79,Environmental Studies,65,317,63.4,Pass
+231198,Reva Pillai,reva198,pass123,Electronics,4,Digital Communication,54,Embedded Systems,81,Control Systems,69,Power Electronics,45,Industrial Management,84,333,66.6,Pass
+231199,Vivaan Pillai,vivaan199,pass123,Artificial Intelligence,5,Python Programming,61,Cloud Computing,92,Cyber Security,82,AI Fundamentals,62,Statistics,52,349,69.8,Pass
+231200,Myra Pillai,myra200,pass123,Data Science,6,Machine Learning,68,Data Mining,52,Big Data,95,IoT Systems,79,Project Management,71,365,73,Pass
+231201,Aarav More,aarav201,pass123,Computer Engineering,3,Data Structures,75,DBMS,63,Computer Networks,57,Microprocessor,45,Mathematics,90,330,66,Pass
+231202,Diya More,diya202,pass123,Information Technology,4,Java Programming,82,Operating Systems,74,Software Engineering,70,Web Technology,62,Environmental Studies,58,346,69.2,Pass
+231203,Rohan More,rohan203,pass123,Electronics,5,Digital Communication,89,Embedded Systems,85,Control Systems,83,Power Electronics,79,Industrial Management,77,413,82.6,Pass
+231204,Sneha More,sneha204,pass123,Artificial Intelligence,6,Python Programming,45,Cloud Computing,45,Cyber Security,45,AI Fundamentals,45,Statistics,45,225,45,Pass
+231205,Kabir More,kabir205,pass123,Data Science,3,Machine Learning,52,Data Mining,56,Big Data,58,IoT Systems,62,Project Management,64,292,58.4,Pass
+231206,Anaya More,anaya206,pass123,Computer Engineering,4,Data Structures,59,DBMS,67,Computer Networks,71,Microprocessor,79,Mathematics,83,359,71.8,Pass
+231207,Vedant More,vedant207,pass123,Information Technology,5,Java Programming,66,Operating Systems,78,Software Engineering,84,Web Technology,45,Environmental Studies,51,324,64.8,Pass
+231208,Isha More,isha208,pass123,Electronics,6,Digital Communication,73,Embedded Systems,89,Control Systems,46,Power Electronics,62,Industrial Management,70,340,68,Pass
+231209,Nikhil More,nikhil209,pass123,Artificial Intelligence,3,Python Programming,80,Cloud Computing,49,Cyber Security,59,AI Fundamentals,79,Statistics,89,356,71.2,Pass
+231210,Mira More,mira210,pass123,Data Science,4,Machine Learning,87,Data Mining,60,Big Data,72,IoT Systems,45,Project Management,57,321,64.2,Pass
+231211,Aditya More,aditya211,pass123,Computer Engineering,5,Data Structures,94,DBMS,71,Computer Networks,85,Microprocessor,62,Mathematics,76,388,77.6,Pass
+231212,Saanvi More,saanvi212,pass123,Information Technology,6,Java Programming,50,Operating Systems,82,Software Engineering,47,Web Technology,79,Environmental Studies,95,353,70.6,Pass
+231213,Om More,om213,pass123,Electronics,3,Digital Communication,57,Embedded Systems,93,Control Systems,60,Power Electronics,45,Industrial Management,63,318,63.6,Pass
+231214,Kavya More,kavya214,pass123,Artificial Intelligence,4,Python Programming,64,Cloud Computing,53,Cyber Security,73,AI Fundamentals,62,Statistics,82,334,66.8,Pass
+231215,Yash More,yash215,pass123,Data Science,5,Machine Learning,71,Data Mining,64,Big Data,86,IoT Systems,79,Project Management,50,350,70,Pass
+231216,Tara More,tara216,pass123,Computer Engineering,6,Data Structures,78,DBMS,75,Computer Networks,48,Microprocessor,45,Mathematics,69,315,63,Pass
+231217,Arjun More,arjun217,pass123,Information Technology,3,Java Programming,85,Operating Systems,86,Software Engineering,61,Web Technology,62,Environmental Studies,88,382,76.4,Pass
+231218,Reva More,reva218,pass123,Electronics,4,Digital Communication,92,Embedded Systems,46,Control Systems,74,Power Electronics,79,Industrial Management,56,347,69.4,Pass
+231219,Vivaan More,vivaan219,pass123,Artificial Intelligence,5,Python Programming,48,Cloud Computing,57,Cyber Security,87,AI Fundamentals,45,Statistics,75,312,62.4,Pass
+231220,Myra More,myra220,pass123,Data Science,6,Machine Learning,55,Data Mining,68,Big Data,49,IoT Systems,62,Project Management,94,328,65.6,Pass
+231221,Aarav Sawant,aarav221,pass123,Computer Engineering,3,Data Structures,62,DBMS,79,Computer Networks,62,Microprocessor,79,Mathematics,62,344,68.8,Pass
+231222,Diya Sawant,diya222,pass123,Information Technology,4,Java Programming,69,Operating Systems,90,Software Engineering,75,Web Technology,45,Environmental Studies,81,360,72,Pass
+231223,Rohan Sawant,rohan223,pass123,Electronics,5,Digital Communication,76,Embedded Systems,50,Control Systems,88,Power Electronics,62,Industrial Management,49,325,65,Pass
+231224,Sneha Sawant,sneha224,pass123,Artificial Intelligence,6,Python Programming,83,Cloud Computing,61,Cyber Security,50,AI Fundamentals,79,Statistics,68,341,68.2,Pass
+231225,Kabir Sawant,kabir225,pass123,Data Science,3,Machine Learning,90,Data Mining,72,Big Data,63,IoT Systems,45,Project Management,87,357,71.4,Pass
+231226,Anaya Sawant,anaya226,pass123,Computer Engineering,4,Data Structures,46,DBMS,83,Computer Networks,76,Microprocessor,62,Mathematics,55,322,64.4,Pass
+231227,Vedant Sawant,vedant227,pass123,Information Technology,5,Java Programming,53,Operating Systems,94,Software Engineering,89,Web Technology,79,Environmental Studies,74,389,77.8,Pass
+231228,Isha Sawant,isha228,pass123,Electronics,6,Digital Communication,60,Embedded Systems,54,Control Systems,51,Power Electronics,45,Industrial Management,93,303,60.6,Pass
+231229,Nikhil Sawant,nikhil229,pass123,Artificial Intelligence,3,Python Programming,67,Cloud Computing,65,Cyber Security,64,AI Fundamentals,62,Statistics,61,319,63.8,Pass
+231230,Mira Sawant,mira230,pass123,Data Science,4,Machine Learning,74,Data Mining,76,Big Data,77,IoT Systems,79,Project Management,80,386,77.2,Pass
+231231,Aditya Sawant,aditya231,pass123,Computer Engineering,5,Data Structures,81,DBMS,87,Computer Networks,90,Microprocessor,45,Mathematics,48,351,70.2,Pass
+231232,Saanvi Sawant,saanvi232,pass123,Information Technology,6,Java Programming,88,Operating Systems,47,Software Engineering,52,Web Technology,62,Environmental Studies,67,316,63.2,Pass
+231233,Om Sawant,om233,pass123,Electronics,3,Digital Communication,95,Embedded Systems,58,Control Systems,65,Power Electronics,79,Industrial Management,86,383,76.6,Pass
+231234,Kavya Sawant,kavya234,pass123,Artificial Intelligence,4,Python Programming,51,Cloud Computing,69,Cyber Security,78,AI Fundamentals,45,Statistics,54,297,59.4,Pass
+231235,Yash Sawant,yash235,pass123,Data Science,5,Machine Learning,58,Data Mining,80,Big Data,91,IoT Systems,62,Project Management,73,364,72.8,Pass
+231236,Tara Sawant,tara236,pass123,Computer Engineering,6,Data Structures,65,DBMS,91,Computer Networks,53,Microprocessor,79,Mathematics,92,380,76,Pass
+231237,Arjun Sawant,arjun237,pass123,Information Technology,3,Java Programming,72,Operating Systems,51,Software Engineering,66,Web Technology,45,Environmental Studies,60,294,58.8,Pass
+231238,Reva Sawant,reva238,pass123,Electronics,4,Digital Communication,79,Embedded Systems,62,Control Systems,79,Power Electronics,62,Industrial Management,79,361,72.2,Pass
+231239,Vivaan Sawant,vivaan239,pass123,Artificial Intelligence,5,Python Programming,86,Cloud Computing,73,Cyber Security,92,AI Fundamentals,79,Statistics,47,377,75.4,Pass
+231240,Myra Sawant,myra240,pass123,Data Science,6,Machine Learning,93,Data Mining,84,Big Data,54,IoT Systems,45,Project Management,66,342,68.4,Pass
+231241,Aarav Jadhav,aarav241,pass123,Computer Engineering,3,Data Structures,49,DBMS,95,Computer Networks,67,Microprocessor,62,Mathematics,85,358,71.6,Pass
+231242,Diya Jadhav,diya242,pass123,Information Technology,4,Java Programming,56,Operating Systems,55,Software Engineering,80,Web Technology,79,Environmental Studies,53,323,64.6,Pass
+231243,Rohan Jadhav,rohan243,pass123,Electronics,5,Digital Communication,63,Embedded Systems,66,Control Systems,93,Power Electronics,45,Industrial Management,72,339,67.8,Pass
+231244,Sneha Jadhav,sneha244,pass123,Artificial Intelligence,6,Python Programming,70,Cloud Computing,77,Cyber Security,55,AI Fundamentals,62,Statistics,91,355,71,Pass
+231245,Kabir Jadhav,kabir245,pass123,Data Science,3,Machine Learning,77,Data Mining,88,Big Data,68,IoT Systems,79,Project Management,59,371,74.2,Pass
+231246,Anaya Jadhav,anaya246,pass123,Computer Engineering,4,Data Structures,84,DBMS,48,Computer Networks,81,Microprocessor,45,Mathematics,78,336,67.2,Pass
+231247,Vedant Jadhav,vedant247,pass123,Information Technology,5,Java Programming,91,Operating Systems,59,Software Engineering,94,Web Technology,62,Environmental Studies,46,352,70.4,Pass
+231248,Isha Jadhav,isha248,pass123,Electronics,6,Digital Communication,47,Embedded Systems,70,Control Systems,56,Power Electronics,79,Industrial Management,65,317,63.4,Pass
+231249,Nikhil Jadhav,nikhil249,pass123,Artificial Intelligence,3,Python Programming,54,Cloud Computing,81,Cyber Security,69,AI Fundamentals,45,Statistics,84,333,66.6,Pass
+231250,Mira Jadhav,mira250,pass123,Data Science,4,Machine Learning,61,Data Mining,92,Big Data,82,IoT Systems,62,Project Management,52,349,69.8,Pass
+231251,Aditya Jadhav,aditya251,pass123,Computer Engineering,5,Data Structures,68,DBMS,52,Computer Networks,95,Microprocessor,79,Mathematics,71,365,73,Pass
+231252,Saanvi Jadhav,saanvi252,pass123,Information Technology,6,Java Programming,75,Operating Systems,63,Software Engineering,57,Web Technology,45,Environmental Studies,90,330,66,Pass
+231253,Om Jadhav,om253,pass123,Electronics,3,Digital Communication,82,Embedded Systems,74,Control Systems,70,Power Electronics,62,Industrial Management,58,346,69.2,Pass
+231254,Kavya Jadhav,kavya254,pass123,Artificial Intelligence,4,Python Programming,89,Cloud Computing,85,Cyber Security,83,AI Fundamentals,79,Statistics,77,413,82.6,Pass
+231255,Yash Jadhav,yash255,pass123,Data Science,5,Machine Learning,45,Data Mining,45,Big Data,45,IoT Systems,45,Project Management,45,225,45,Pass
+231256,Tara Jadhav,tara256,pass123,Computer Engineering,6,Data Structures,52,DBMS,56,Computer Networks,58,Microprocessor,62,Mathematics,64,292,58.4,Pass
+231257,Arjun Jadhav,arjun257,pass123,Information Technology,3,Java Programming,59,Operating Systems,67,Software Engineering,71,Web Technology,79,Environmental Studies,83,359,71.8,Pass
+231258,Reva Jadhav,reva258,pass123,Electronics,4,Digital Communication,66,Embedded Systems,78,Control Systems,84,Power Electronics,45,Industrial Management,51,324,64.8,Pass
+231259,Vivaan Jadhav,vivaan259,pass123,Artificial Intelligence,5,Python Programming,73,Cloud Computing,89,Cyber Security,46,AI Fundamentals,62,Statistics,70,340,68,Pass
+231260,Myra Jadhav,myra260,pass123,Data Science,6,Machine Learning,80,Data Mining,49,Big Data,59,IoT Systems,79,Project Management,89,356,71.2,Pass
+231261,Aarav Chavan,aarav261,pass123,Computer Engineering,3,Data Structures,87,DBMS,60,Computer Networks,72,Microprocessor,45,Mathematics,57,321,64.2,Pass
+231262,Diya Chavan,diya262,pass123,Information Technology,4,Java Programming,94,Operating Systems,71,Software Engineering,85,Web Technology,62,Environmental Studies,76,388,77.6,Pass
+231263,Rohan Chavan,rohan263,pass123,Electronics,5,Digital Communication,50,Embedded Systems,82,Control Systems,47,Power Electronics,79,Industrial Management,95,353,70.6,Pass
+231264,Sneha Chavan,sneha264,pass123,Artificial Intelligence,6,Python Programming,57,Cloud Computing,93,Cyber Security,60,AI Fundamentals,45,Statistics,63,318,63.6,Pass
+231265,Kabir Chavan,kabir265,pass123,Data Science,3,Machine Learning,64,Data Mining,53,Big Data,73,IoT Systems,62,Project Management,82,334,66.8,Pass
+231266,Anaya Chavan,anaya266,pass123,Computer Engineering,4,Data Structures,71,DBMS,64,Computer Networks,86,Microprocessor,79,Mathematics,50,350,70,Pass
+231267,Vedant Chavan,vedant267,pass123,Information Technology,5,Java Programming,78,Operating Systems,75,Software Engineering,48,Web Technology,45,Environmental Studies,69,315,63,Pass
+231268,Isha Chavan,isha268,pass123,Electronics,6,Digital Communication,85,Embedded Systems,86,Control Systems,61,Power Electronics,62,Industrial Management,88,382,76.4,Pass
+231269,Nikhil Chavan,nikhil269,pass123,Artificial Intelligence,3,Python Programming,92,Cloud Computing,46,Cyber Security,74,AI Fundamentals,79,Statistics,56,347,69.4,Pass
+231270,Mira Chavan,mira270,pass123,Data Science,4,Machine Learning,48,Data Mining,57,Big Data,87,IoT Systems,45,Project Management,75,312,62.4,Pass
+231271,Aditya Chavan,aditya271,pass123,Computer Engineering,5,Data Structures,55,DBMS,68,Computer Networks,49,Microprocessor,62,Mathematics,94,328,65.6,Pass
+231272,Saanvi Chavan,saanvi272,pass123,Information Technology,6,Java Programming,62,Operating Systems,79,Software Engineering,62,Web Technology,79,Environmental Studies,62,344,68.8,Pass
+231273,Om Chavan,om273,pass123,Electronics,3,Digital Communication,69,Embedded Systems,90,Control Systems,75,Power Electronics,45,Industrial Management,81,360,72,Pass
+231274,Kavya Chavan,kavya274,pass123,Artificial Intelligence,4,Python Programming,76,Cloud Computing,50,Cyber Security,88,AI Fundamentals,62,Statistics,49,325,65,Pass
+231275,Yash Chavan,yash275,pass123,Data Science,5,Machine Learning,83,Data Mining,61,Big Data,50,IoT Systems,79,Project Management,68,341,68.2,Pass
+231276,Tara Chavan,tara276,pass123,Computer Engineering,6,Data Structures,90,DBMS,72,Computer Networks,63,Microprocessor,45,Mathematics,87,357,71.4,Pass
+231277,Arjun Chavan,arjun277,pass123,Information Technology,3,Java Programming,46,Operating Systems,83,Software Engineering,76,Web Technology,62,Environmental Studies,55,322,64.4,Pass
+231278,Reva Chavan,reva278,pass123,Electronics,4,Digital Communication,53,Embedded Systems,94,Control Systems,89,Power Electronics,79,Industrial Management,74,389,77.8,Pass
+231279,Vivaan Chavan,vivaan279,pass123,Artificial Intelligence,5,Python Programming,60,Cloud Computing,54,Cyber Security,51,AI Fundamentals,45,Statistics,93,303,60.6,Pass
+231280,Myra Chavan,myra280,pass123,Data Science,6,Machine Learning,67,Data Mining,65,Big Data,64,IoT Systems,62,Project Management,61,319,63.8,Pass
+231281,Aarav Gupta,aarav281,pass123,Computer Engineering,3,Data Structures,74,DBMS,76,Computer Networks,77,Microprocessor,79,Mathematics,80,386,77.2,Pass
+231282,Diya Gupta,diya282,pass123,Information Technology,4,Java Programming,81,Operating Systems,87,Software Engineering,90,Web Technology,45,Environmental Studies,48,351,70.2,Pass
+231283,Rohan Gupta,rohan283,pass123,Electronics,5,Digital Communication,88,Embedded Systems,47,Control Systems,52,Power Electronics,62,Industrial Management,67,316,63.2,Pass
+231284,Sneha Gupta,sneha284,pass123,Artificial Intelligence,6,Python Programming,95,Cloud Computing,58,Cyber Security,65,AI Fundamentals,79,Statistics,86,383,76.6,Pass
+231285,Kabir Gupta,kabir285,pass123,Data Science,3,Machine Learning,51,Data Mining,69,Big Data,78,IoT Systems,45,Project Management,54,297,59.4,Pass
+231286,Anaya Gupta,anaya286,pass123,Computer Engineering,4,Data Structures,58,DBMS,80,Computer Networks,91,Microprocessor,62,Mathematics,73,364,72.8,Pass
+231287,Vedant Gupta,vedant287,pass123,Information Technology,5,Java Programming,65,Operating Systems,91,Software Engineering,53,Web Technology,79,Environmental Studies,92,380,76,Pass
+231288,Isha Gupta,isha288,pass123,Electronics,6,Digital Communication,72,Embedded Systems,51,Control Systems,66,Power Electronics,45,Industrial Management,60,294,58.8,Pass
+231289,Nikhil Gupta,nikhil289,pass123,Artificial Intelligence,3,Python Programming,79,Cloud Computing,62,Cyber Security,79,AI Fundamentals,62,Statistics,79,361,72.2,Pass
+231290,Mira Gupta,mira290,pass123,Data Science,4,Machine Learning,86,Data Mining,73,Big Data,92,IoT Systems,79,Project Management,47,377,75.4,Pass
+231291,Aditya Gupta,aditya291,pass123,Computer Engineering,5,Data Structures,93,DBMS,84,Computer Networks,54,Microprocessor,45,Mathematics,66,342,68.4,Pass
+231292,Saanvi Gupta,saanvi292,pass123,Information Technology,6,Java Programming,49,Operating Systems,95,Software Engineering,67,Web Technology,62,Environmental Studies,85,358,71.6,Pass
+231293,Om Gupta,om293,pass123,Electronics,3,Digital Communication,56,Embedded Systems,55,Control Systems,80,Power Electronics,79,Industrial Management,53,323,64.6,Pass
+231294,Kavya Gupta,kavya294,pass123,Artificial Intelligence,4,Python Programming,63,Cloud Computing,66,Cyber Security,93,AI Fundamentals,45,Statistics,72,339,67.8,Pass
+231295,Yash Gupta,yash295,pass123,Data Science,5,Machine Learning,70,Data Mining,77,Big Data,55,IoT Systems,62,Project Management,91,355,71,Pass
+231296,Tara Gupta,tara296,pass123,Computer Engineering,6,Data Structures,77,DBMS,88,Computer Networks,68,Microprocessor,79,Mathematics,59,371,74.2,Pass
+231297,Arjun Gupta,arjun297,pass123,Information Technology,3,Java Programming,84,Operating Systems,48,Software Engineering,81,Web Technology,45,Environmental Studies,78,336,67.2,Pass
+231298,Reva Gupta,reva298,pass123,Electronics,4,Digital Communication,91,Embedded Systems,59,Control Systems,94,Power Electronics,62,Industrial Management,46,352,70.4,Pass
+231299,Vivaan Gupta,vivaan299,pass123,Artificial Intelligence,5,Python Programming,47,Cloud Computing,70,Cyber Security,56,AI Fundamentals,79,Statistics,65,317,63.4,Pass
+231300,Myra Gupta,myra300,pass123,Data Science,6,Machine Learning,54,Data Mining,81,Big Data,69,IoT Systems,45,Project Management,84,333,66.6,Pass
+231301,Aarav Iyer,aarav301,pass123,Computer Engineering,3,Data Structures,61,DBMS,92,Computer Networks,82,Microprocessor,62,Mathematics,52,349,69.8,Pass
+231302,Diya Iyer,diya302,pass123,Information Technology,4,Java Programming,68,Operating Systems,52,Software Engineering,95,Web Technology,79,Environmental Studies,71,365,73,Pass
+231303,Rohan Iyer,rohan303,pass123,Electronics,5,Digital Communication,75,Embedded Systems,63,Control Systems,57,Power Electronics,45,Industrial Management,90,330,66,Pass
+231304,Sneha Iyer,sneha304,pass123,Artificial Intelligence,6,Python Programming,82,Cloud Computing,74,Cyber Security,70,AI Fundamentals,62,Statistics,58,346,69.2,Pass
+231305,Kabir Iyer,kabir305,pass123,Data Science,3,Machine Learning,89,Data Mining,85,Big Data,83,IoT Systems,79,Project Management,77,413,82.6,Pass
+231306,Anaya Iyer,anaya306,pass123,Computer Engineering,4,Data Structures,45,DBMS,45,Computer Networks,45,Microprocessor,45,Mathematics,45,225,45,Pass
+231307,Vedant Iyer,vedant307,pass123,Information Technology,5,Java Programming,52,Operating Systems,56,Software Engineering,58,Web Technology,62,Environmental Studies,64,292,58.4,Pass
+231308,Isha Iyer,isha308,pass123,Electronics,6,Digital Communication,59,Embedded Systems,67,Control Systems,71,Power Electronics,79,Industrial Management,83,359,71.8,Pass
+231309,Nikhil Iyer,nikhil309,pass123,Artificial Intelligence,3,Python Programming,66,Cloud Computing,78,Cyber Security,84,AI Fundamentals,45,Statistics,51,324,64.8,Pass
+231310,Mira Iyer,mira310,pass123,Data Science,4,Machine Learning,73,Data Mining,89,Big Data,46,IoT Systems,62,Project Management,70,340,68,Pass
+231311,Aditya Iyer,aditya311,pass123,Computer Engineering,5,Data Structures,80,DBMS,49,Computer Networks,59,Microprocessor,79,Mathematics,89,356,71.2,Pass
+231312,Saanvi Iyer,saanvi312,pass123,Information Technology,6,Java Programming,87,Operating Systems,60,Software Engineering,72,Web Technology,45,Environmental Studies,57,321,64.2,Pass
+231313,Om Iyer,om313,pass123,Electronics,3,Digital Communication,94,Embedded Systems,71,Control Systems,85,Power Electronics,62,Industrial Management,76,388,77.6,Pass
+231314,Kavya Iyer,kavya314,pass123,Artificial Intelligence,4,Python Programming,50,Cloud Computing,82,Cyber Security,47,AI Fundamentals,79,Statistics,95,353,70.6,Pass
+231315,Yash Iyer,yash315,pass123,Data Science,5,Machine Learning,57,Data Mining,93,Big Data,60,IoT Systems,45,Project Management,63,318,63.6,Pass
+231316,Tara Iyer,tara316,pass123,Computer Engineering,6,Data Structures,64,DBMS,53,Computer Networks,73,Microprocessor,62,Mathematics,82,334,66.8,Pass
+231317,Arjun Iyer,arjun317,pass123,Information Technology,3,Java Programming,71,Operating Systems,64,Software Engineering,86,Web Technology,79,Environmental Studies,50,350,70,Pass
+231318,Reva Iyer,reva318,pass123,Electronics,4,Digital Communication,78,Embedded Systems,75,Control Systems,48,Power Electronics,45,Industrial Management,69,315,63,Pass
+231319,Vivaan Iyer,vivaan319,pass123,Artificial Intelligence,5,Python Programming,85,Cloud Computing,86,Cyber Security,61,AI Fundamentals,62,Statistics,88,382,76.4,Pass
+231320,Myra Iyer,myra320,pass123,Data Science,6,Machine Learning,92,Data Mining,46,Big Data,74,IoT Systems,79,Project Management,56,347,69.4,Pass
+231321,Aarav Bhosale,aarav321,pass123,Computer Engineering,3,Data Structures,48,DBMS,57,Computer Networks,87,Microprocessor,45,Mathematics,75,312,62.4,Pass
+231322,Diya Bhosale,diya322,pass123,Information Technology,4,Java Programming,55,Operating Systems,68,Software Engineering,49,Web Technology,62,Environmental Studies,94,328,65.6,Pass
+231323,Rohan Bhosale,rohan323,pass123,Electronics,5,Digital Communication,62,Embedded Systems,79,Control Systems,62,Power Electronics,79,Industrial Management,62,344,68.8,Pass
+231324,Sneha Bhosale,sneha324,pass123,Artificial Intelligence,6,Python Programming,69,Cloud Computing,90,Cyber Security,75,AI Fundamentals,45,Statistics,81,360,72,Pass
+231325,Kabir Bhosale,kabir325,pass123,Data Science,3,Machine Learning,76,Data Mining,50,Big Data,88,IoT Systems,62,Project Management,49,325,65,Pass
+231326,Anaya Bhosale,anaya326,pass123,Computer Engineering,4,Data Structures,83,DBMS,61,Computer Networks,50,Microprocessor,79,Mathematics,68,341,68.2,Pass
+231327,Vedant Bhosale,vedant327,pass123,Information Technology,5,Java Programming,90,Operating Systems,72,Software Engineering,63,Web Technology,45,Environmental Studies,87,357,71.4,Pass
+231328,Isha Bhosale,isha328,pass123,Electronics,6,Digital Communication,46,Embedded Systems,83,Control Systems,76,Power Electronics,62,Industrial Management,55,322,64.4,Pass
+231329,Nikhil Bhosale,nikhil329,pass123,Artificial Intelligence,3,Python Programming,53,Cloud Computing,94,Cyber Security,89,AI Fundamentals,79,Statistics,74,389,77.8,Pass
+231330,Mira Bhosale,mira330,pass123,Data Science,4,Machine Learning,60,Data Mining,54,Big Data,51,IoT Systems,45,Project Management,93,303,60.6,Pass
+231331,Aditya Bhosale,aditya331,pass123,Computer Engineering,5,Data Structures,67,DBMS,65,Computer Networks,64,Microprocessor,62,Mathematics,61,319,63.8,Pass
+231332,Saanvi Bhosale,saanvi332,pass123,Information Technology,6,Java Programming,74,Operating Systems,76,Software Engineering,77,Web Technology,79,Environmental Studies,80,386,77.2,Pass
+231333,Om Bhosale,om333,pass123,Electronics,3,Digital Communication,81,Embedded Systems,87,Control Systems,90,Power Electronics,45,Industrial Management,48,351,70.2,Pass
+231334,Kavya Bhosale,kavya334,pass123,Artificial Intelligence,4,Python Programming,88,Cloud Computing,47,Cyber Security,52,AI Fundamentals,62,Statistics,67,316,63.2,Pass
+231335,Yash Bhosale,yash335,pass123,Data Science,5,Machine Learning,95,Data Mining,58,Big Data,65,IoT Systems,79,Project Management,86,383,76.6,Pass
+231336,Tara Bhosale,tara336,pass123,Computer Engineering,6,Data Structures,51,DBMS,69,Computer Networks,78,Microprocessor,45,Mathematics,54,297,59.4,Pass
+231337,Arjun Bhosale,arjun337,pass123,Information Technology,3,Java Programming,58,Operating Systems,80,Software Engineering,91,Web Technology,62,Environmental Studies,73,364,72.8,Pass
+231338,Reva Bhosale,reva338,pass123,Electronics,4,Digital Communication,65,Embedded Systems,91,Control Systems,53,Power Electronics,79,Industrial Management,92,380,76,Pass
+231339,Vivaan Bhosale,vivaan339,pass123,Artificial Intelligence,5,Python Programming,72,Cloud Computing,51,Cyber Security,66,AI Fundamentals,45,Statistics,60,294,58.8,Pass
+231340,Myra Bhosale,myra340,pass123,Data Science,6,Machine Learning,79,Data Mining,62,Big Data,79,IoT Systems,62,Project Management,79,361,72.2,Pass
+231341,Aarav Kadam,aarav341,pass123,Computer Engineering,3,Data Structures,86,DBMS,73,Computer Networks,92,Microprocessor,79,Mathematics,47,377,75.4,Pass
+231342,Diya Kadam,diya342,pass123,Information Technology,4,Java Programming,93,Operating Systems,84,Software Engineering,54,Web Technology,45,Environmental Studies,66,342,68.4,Pass
+231343,Rohan Kadam,rohan343,pass123,Electronics,5,Digital Communication,49,Embedded Systems,95,Control Systems,67,Power Electronics,62,Industrial Management,85,358,71.6,Pass
+231344,Sneha Kadam,sneha344,pass123,Artificial Intelligence,6,Python Programming,56,Cloud Computing,55,Cyber Security,80,AI Fundamentals,79,Statistics,53,323,64.6,Pass
+231345,Kabir Kadam,kabir345,pass123,Data Science,3,Machine Learning,63,Data Mining,66,Big Data,93,IoT Systems,45,Project Management,72,339,67.8,Pass
+231346,Anaya Kadam,anaya346,pass123,Computer Engineering,4,Data Structures,70,DBMS,77,Computer Networks,55,Microprocessor,62,Mathematics,91,355,71,Pass
+231347,Vedant Kadam,vedant347,pass123,Information Technology,5,Java Programming,77,Operating Systems,88,Software Engineering,68,Web Technology,79,Environmental Studies,59,371,74.2,Pass
+231348,Isha Kadam,isha348,pass123,Electronics,6,Digital Communication,84,Embedded Systems,48,Control Systems,81,Power Electronics,45,Industrial Management,78,336,67.2,Pass
+231349,Nikhil Kadam,nikhil349,pass123,Artificial Intelligence,3,Python Programming,91,Cloud Computing,59,Cyber Security,94,AI Fundamentals,62,Statistics,46,352,70.4,Pass
+231350,Mira Kadam,mira350,pass123,Data Science,4,Machine Learning,47,Data Mining,70,Big Data,56,IoT Systems,79,Project Management,65,317,63.4,Pass
+231351,Aditya Kadam,aditya351,pass123,Computer Engineering,5,Data Structures,54,DBMS,81,Computer Networks,69,Microprocessor,45,Mathematics,84,333,66.6,Pass
+231352,Saanvi Kadam,saanvi352,pass123,Information Technology,6,Java Programming,61,Operating Systems,92,Software Engineering,82,Web Technology,62,Environmental Studies,52,349,69.8,Pass
+231353,Om Kadam,om353,pass123,Electronics,3,Digital Communication,68,Embedded Systems,52,Control Systems,95,Power Electronics,79,Industrial Management,71,365,73,Pass
+231354,Kavya Kadam,kavya354,pass123,Artificial Intelligence,4,Python Programming,75,Cloud Computing,63,Cyber Security,57,AI Fundamentals,45,Statistics,90,330,66,Pass
+231355,Yash Kadam,yash355,pass123,Data Science,5,Machine Learning,82,Data Mining,74,Big Data,70,IoT Systems,62,Project Management,58,346,69.2,Pass
+231356,Tara Kadam,tara356,pass123,Computer Engineering,6,Data Structures,89,DBMS,85,Computer Networks,83,Microprocessor,79,Mathematics,77,413,82.6,Pass
+231357,Arjun Kadam,arjun357,pass123,Information Technology,3,Java Programming,45,Operating Systems,45,Software Engineering,45,Web Technology,45,Environmental Studies,45,225,45,Pass
+231358,Reva Kadam,reva358,pass123,Electronics,4,Digital Communication,52,Embedded Systems,56,Control Systems,58,Power Electronics,62,Industrial Management,64,292,58.4,Pass
+231359,Vivaan Kadam,vivaan359,pass123,Artificial Intelligence,5,Python Programming,59,Cloud Computing,67,Cyber Security,71,AI Fundamentals,79,Statistics,83,359,71.8,Pass
+231360,Myra Kadam,myra360,pass123,Data Science,6,Machine Learning,66,Data Mining,78,Big Data,84,IoT Systems,45,Project Management,51,324,64.8,Pass
+231361,Aarav Shetty,aarav361,pass123,Computer Engineering,3,Data Structures,73,DBMS,89,Computer Networks,46,Microprocessor,62,Mathematics,70,340,68,Pass
+231362,Diya Shetty,diya362,pass123,Information Technology,4,Java Programming,80,Operating Systems,49,Software Engineering,59,Web Technology,79,Environmental Studies,89,356,71.2,Pass
+231363,Rohan Shetty,rohan363,pass123,Electronics,5,Digital Communication,87,Embedded Systems,60,Control Systems,72,Power Electronics,45,Industrial Management,57,321,64.2,Pass
+231364,Sneha Shetty,sneha364,pass123,Artificial Intelligence,6,Python Programming,94,Cloud Computing,71,Cyber Security,85,AI Fundamentals,62,Statistics,76,388,77.6,Pass
+231365,Kabir Shetty,kabir365,pass123,Data Science,3,Machine Learning,50,Data Mining,82,Big Data,47,IoT Systems,79,Project Management,95,353,70.6,Pass
+231366,Anaya Shetty,anaya366,pass123,Computer Engineering,4,Data Structures,57,DBMS,93,Computer Networks,60,Microprocessor,45,Mathematics,63,318,63.6,Pass
+231367,Vedant Shetty,vedant367,pass123,Information Technology,5,Java Programming,64,Operating Systems,53,Software Engineering,73,Web Technology,62,Environmental Studies,82,334,66.8,Pass
+231368,Isha Shetty,isha368,pass123,Electronics,6,Digital Communication,71,Embedded Systems,64,Control Systems,86,Power Electronics,79,Industrial Management,50,350,70,Pass
+231369,Nikhil Shetty,nikhil369,pass123,Artificial Intelligence,3,Python Programming,78,Cloud Computing,75,Cyber Security,48,AI Fundamentals,45,Statistics,69,315,63,Pass
+231370,Mira Shetty,mira370,pass123,Data Science,4,Machine Learning,85,Data Mining,86,Big Data,61,IoT Systems,62,Project Management,88,382,76.4,Pass
+231371,Aditya Shetty,aditya371,pass123,Computer Engineering,5,Data Structures,92,DBMS,46,Computer Networks,74,Microprocessor,79,Mathematics,56,347,69.4,Pass
+231372,Saanvi Shetty,saanvi372,pass123,Information Technology,6,Java Programming,48,Operating Systems,57,Software Engineering,87,Web Technology,45,Environmental Studies,75,312,62.4,Pass
+231373,Om Shetty,om373,pass123,Electronics,3,Digital Communication,55,Embedded Systems,68,Control Systems,49,Power Electronics,62,Industrial Management,94,328,65.6,Pass
+231374,Kavya Shetty,kavya374,pass123,Artificial Intelligence,4,Python Programming,62,Cloud Computing,79,Cyber Security,62,AI Fundamentals,79,Statistics,62,344,68.8,Pass
+231375,Yash Shetty,yash375,pass123,Data Science,5,Machine Learning,69,Data Mining,90,Big Data,75,IoT Systems,45,Project Management,81,360,72,Pass
+231376,Tara Shetty,tara376,pass123,Computer Engineering,6,Data Structures,76,DBMS,50,Computer Networks,88,Microprocessor,62,Mathematics,49,325,65,Pass
+231377,Arjun Shetty,arjun377,pass123,Information Technology,3,Java Programming,83,Operating Systems,61,Software Engineering,50,Web Technology,79,Environmental Studies,68,341,68.2,Pass
+231378,Reva Shetty,reva378,pass123,Electronics,4,Digital Communication,90,Embedded Systems,72,Control Systems,63,Power Electronics,45,Industrial Management,87,357,71.4,Pass
+231379,Vivaan Shetty,vivaan379,pass123,Artificial Intelligence,5,Python Programming,46,Cloud Computing,83,Cyber Security,76,AI Fundamentals,62,Statistics,55,322,64.4,Pass
+231380,Myra Shetty,myra380,pass123,Data Science,6,Machine Learning,53,Data Mining,94,Big Data,89,IoT Systems,79,Project Management,74,389,77.8,Pass
+231381,Aarav Naik,aarav381,pass123,Computer Engineering,3,Data Structures,60,DBMS,54,Computer Networks,51,Microprocessor,45,Mathematics,93,303,60.6,Pass
+231382,Diya Naik,diya382,pass123,Information Technology,4,Java Programming,67,Operating Systems,65,Software Engineering,64,Web Technology,62,Environmental Studies,61,319,63.8,Pass
+231383,Rohan Naik,rohan383,pass123,Electronics,5,Digital Communication,74,Embedded Systems,76,Control Systems,77,Power Electronics,79,Industrial Management,80,386,77.2,Pass
+231384,Sneha Naik,sneha384,pass123,Artificial Intelligence,6,Python Programming,81,Cloud Computing,87,Cyber Security,90,AI Fundamentals,45,Statistics,48,351,70.2,Pass
+231385,Kabir Naik,kabir385,pass123,Data Science,3,Machine Learning,88,Data Mining,47,Big Data,52,IoT Systems,62,Project Management,67,316,63.2,Pass
+231386,Anaya Naik,anaya386,pass123,Computer Engineering,4,Data Structures,95,DBMS,58,Computer Networks,65,Microprocessor,79,Mathematics,86,383,76.6,Pass
+231387,Vedant Naik,vedant387,pass123,Information Technology,5,Java Programming,51,Operating Systems,69,Software Engineering,78,Web Technology,45,Environmental Studies,54,297,59.4,Pass
+231388,Isha Naik,isha388,pass123,Electronics,6,Digital Communication,58,Embedded Systems,80,Control Systems,91,Power Electronics,62,Industrial Management,73,364,72.8,Pass
+231389,Nikhil Naik,nikhil389,pass123,Artificial Intelligence,3,Python Programming,65,Cloud Computing,91,Cyber Security,53,AI Fundamentals,79,Statistics,92,380,76,Pass
+231390,Mira Naik,mira390,pass123,Data Science,4,Machine Learning,72,Data Mining,51,Big Data,66,IoT Systems,45,Project Management,60,294,58.8,Pass
+231391,Aditya Naik,aditya391,pass123,Computer Engineering,5,Data Structures,79,DBMS,62,Computer Networks,79,Microprocessor,62,Mathematics,79,361,72.2,Pass
+231392,Saanvi Naik,saanvi392,pass123,Information Technology,6,Java Programming,86,Operating Systems,73,Software Engineering,92,Web Technology,79,Environmental Studies,47,377,75.4,Pass
+231393,Om Naik,om393,pass123,Electronics,3,Digital Communication,93,Embedded Systems,84,Control Systems,54,Power Electronics,45,Industrial Management,66,342,68.4,Pass
+231394,Kavya Naik,kavya394,pass123,Artificial Intelligence,4,Python Programming,49,Cloud Computing,95,Cyber Security,67,AI Fundamentals,62,Statistics,85,358,71.6,Pass
+231395,Yash Naik,yash395,pass123,Data Science,5,Machine Learning,56,Data Mining,55,Big Data,80,IoT Systems,79,Project Management,53,323,64.6,Pass
+231396,Tara Naik,tara396,pass123,Computer Engineering,6,Data Structures,63,DBMS,66,Computer Networks,93,Microprocessor,45,Mathematics,72,339,67.8,Pass
+231397,Arjun Naik,arjun397,pass123,Information Technology,3,Java Programming,70,Operating Systems,77,Software Engineering,55,Web Technology,62,Environmental Studies,91,355,71,Pass
+231398,Reva Naik,reva398,pass123,Electronics,4,Digital Communication,77,Embedded Systems,88,Control Systems,68,Power Electronics,79,Industrial Management,59,371,74.2,Pass
+231399,Vivaan Naik,vivaan399,pass123,Artificial Intelligence,5,Python Programming,84,Cloud Computing,48,Cyber Security,81,AI Fundamentals,45,Statistics,78,336,67.2,Pass
+231400,Myra Naik,myra400,pass123,Data Science,6,Machine Learning,91,Data Mining,59,Big Data,94,IoT Systems,62,Project Management,46,352,70.4,Pass
+231401,Aarav Sharma,aarav401,pass123,Computer Engineering,3,Data Structures,47,DBMS,70,Computer Networks,56,Microprocessor,79,Mathematics,65,317,63.4,Pass
+231402,Diya Sharma,diya402,pass123,Information Technology,4,Java Programming,54,Operating Systems,81,Software Engineering,69,Web Technology,45,Environmental Studies,84,333,66.6,Pass
+231403,Rohan Sharma,rohan403,pass123,Electronics,5,Digital Communication,61,Embedded Systems,92,Control Systems,82,Power Electronics,62,Industrial Management,52,349,69.8,Pass
+231404,Sneha Sharma,sneha404,pass123,Artificial Intelligence,6,Python Programming,68,Cloud Computing,52,Cyber Security,95,AI Fundamentals,79,Statistics,71,365,73,Pass
+231405,Kabir Sharma,kabir405,pass123,Data Science,3,Machine Learning,75,Data Mining,63,Big Data,57,IoT Systems,45,Project Management,90,330,66,Pass
+231406,Anaya Sharma,anaya406,pass123,Computer Engineering,4,Data Structures,82,DBMS,74,Computer Networks,70,Microprocessor,62,Mathematics,58,346,69.2,Pass
+231407,Vedant Sharma,vedant407,pass123,Information Technology,5,Java Programming,89,Operating Systems,85,Software Engineering,83,Web Technology,79,Environmental Studies,77,413,82.6,Pass
+231408,Isha Sharma,isha408,pass123,Electronics,6,Digital Communication,45,Embedded Systems,45,Control Systems,45,Power Electronics,45,Industrial Management,45,225,45,Pass
+231409,Nikhil Sharma,nikhil409,pass123,Artificial Intelligence,3,Python Programming,52,Cloud Computing,56,Cyber Security,58,AI Fundamentals,62,Statistics,64,292,58.4,Pass
+231410,Mira Sharma,mira410,pass123,Data Science,4,Machine Learning,59,Data Mining,67,Big Data,71,IoT Systems,79,Project Management,83,359,71.8,Pass
+231411,Aditya Sharma,aditya411,pass123,Computer Engineering,5,Data Structures,66,DBMS,78,Computer Networks,84,Microprocessor,45,Mathematics,51,324,64.8,Pass
+231412,Saanvi Sharma,saanvi412,pass123,Information Technology,6,Java Programming,73,Operating Systems,89,Software Engineering,46,Web Technology,62,Environmental Studies,70,340,68,Pass
+231413,Om Sharma,om413,pass123,Electronics,3,Digital Communication,80,Embedded Systems,49,Control Systems,59,Power Electronics,79,Industrial Management,89,356,71.2,Pass
+231414,Kavya Sharma,kavya414,pass123,Artificial Intelligence,4,Python Programming,87,Cloud Computing,60,Cyber Security,72,AI Fundamentals,45,Statistics,57,321,64.2,Pass
+231415,Yash Sharma,yash415,pass123,Data Science,5,Machine Learning,94,Data Mining,71,Big Data,85,IoT Systems,62,Project Management,76,388,77.6,Pass
+231416,Tara Sharma,tara416,pass123,Computer Engineering,6,Data Structures,50,DBMS,82,Computer Networks,47,Microprocessor,79,Mathematics,95,353,70.6,Pass
+231417,Arjun Sharma,arjun417,pass123,Information Technology,3,Java Programming,57,Operating Systems,93,Software Engineering,60,Web Technology,45,Environmental Studies,63,318,63.6,Pass
+231418,Reva Sharma,reva418,pass123,Electronics,4,Digital Communication,64,Embedded Systems,53,Control Systems,73,Power Electronics,62,Industrial Management,82,334,66.8,Pass
+231419,Vivaan Sharma,vivaan419,pass123,Artificial Intelligence,5,Python Programming,71,Cloud Computing,64,Cyber Security,86,AI Fundamentals,79,Statistics,50,350,70,Pass
+231420,Myra Sharma,myra420,pass123,Data Science,6,Machine Learning,78,Data Mining,75,Big Data,48,IoT Systems,45,Project Management,69,315,63,Pass
+231421,Aarav Patil,aarav421,pass123,Computer Engineering,3,Data Structures,85,DBMS,86,Computer Networks,61,Microprocessor,62,Mathematics,88,382,76.4,Pass
+231422,Diya Patil,diya422,pass123,Information Technology,4,Java Programming,92,Operating Systems,46,Software Engineering,74,Web Technology,79,Environmental Studies,56,347,69.4,Pass
+231423,Rohan Patil,rohan423,pass123,Electronics,5,Digital Communication,48,Embedded Systems,57,Control Systems,87,Power Electronics,45,Industrial Management,75,312,62.4,Pass
+231424,Sneha Patil,sneha424,pass123,Artificial Intelligence,6,Python Programming,55,Cloud Computing,68,Cyber Security,49,AI Fundamentals,62,Statistics,94,328,65.6,Pass
+231425,Kabir Patil,kabir425,pass123,Data Science,3,Machine Learning,62,Data Mining,79,Big Data,62,IoT Systems,79,Project Management,62,344,68.8,Pass
+231426,Anaya Patil,anaya426,pass123,Computer Engineering,4,Data Structures,69,DBMS,90,Computer Networks,75,Microprocessor,45,Mathematics,81,360,72,Pass
+231427,Vedant Patil,vedant427,pass123,Information Technology,5,Java Programming,76,Operating Systems,50,Software Engineering,88,Web Technology,62,Environmental Studies,49,325,65,Pass
+231428,Isha Patil,isha428,pass123,Electronics,6,Digital Communication,83,Embedded Systems,61,Control Systems,50,Power Electronics,79,Industrial Management,68,341,68.2,Pass
+231429,Nikhil Patil,nikhil429,pass123,Artificial Intelligence,3,Python Programming,90,Cloud Computing,72,Cyber Security,63,AI Fundamentals,45,Statistics,87,357,71.4,Pass
+231430,Mira Patil,mira430,pass123,Data Science,4,Machine Learning,46,Data Mining,83,Big Data,76,IoT Systems,62,Project Management,55,322,64.4,Pass
+231431,Aditya Patil,aditya431,pass123,Computer Engineering,5,Data Structures,53,DBMS,94,Computer Networks,89,Microprocessor,79,Mathematics,74,389,77.8,Pass
+231432,Saanvi Patil,saanvi432,pass123,Information Technology,6,Java Programming,60,Operating Systems,54,Software Engineering,51,Web Technology,45,Environmental Studies,93,303,60.6,Pass
+231433,Om Patil,om433,pass123,Electronics,3,Digital Communication,67,Embedded Systems,65,Control Systems,64,Power Electronics,62,Industrial Management,61,319,63.8,Pass
+231434,Kavya Patil,kavya434,pass123,Artificial Intelligence,4,Python Programming,74,Cloud Computing,76,Cyber Security,77,AI Fundamentals,79,Statistics,80,386,77.2,Pass
+231435,Yash Patil,yash435,pass123,Data Science,5,Machine Learning,81,Data Mining,87,Big Data,90,IoT Systems,45,Project Management,48,351,70.2,Pass
+231436,Tara Patil,tara436,pass123,Computer Engineering,6,Data Structures,88,DBMS,47,Computer Networks,52,Microprocessor,62,Mathematics,67,316,63.2,Pass
+231437,Arjun Patil,arjun437,pass123,Information Technology,3,Java Programming,95,Operating Systems,58,Software Engineering,65,Web Technology,79,Environmental Studies,86,383,76.6,Pass
+231438,Reva Patil,reva438,pass123,Electronics,4,Digital Communication,51,Embedded Systems,69,Control Systems,78,Power Electronics,45,Industrial Management,54,297,59.4,Pass
+231439,Vivaan Patil,vivaan439,pass123,Artificial Intelligence,5,Python Programming,58,Cloud Computing,80,Cyber Security,91,AI Fundamentals,62,Statistics,73,364,72.8,Pass
+231440,Myra Patil,myra440,pass123,Data Science,6,Machine Learning,65,Data Mining,91,Big Data,53,IoT Systems,79,Project Management,92,380,76,Pass
+231441,Aarav Mehta,aarav441,pass123,Computer Engineering,3,Data Structures,72,DBMS,51,Computer Networks,66,Microprocessor,45,Mathematics,60,294,58.8,Pass
+231442,Diya Mehta,diya442,pass123,Information Technology,4,Java Programming,79,Operating Systems,62,Software Engineering,79,Web Technology,62,Environmental Studies,79,361,72.2,Pass
+231443,Rohan Mehta,rohan443,pass123,Electronics,5,Digital Communication,86,Embedded Systems,73,Control Systems,92,Power Electronics,79,Industrial Management,47,377,75.4,Pass
+231444,Sneha Mehta,sneha444,pass123,Artificial Intelligence,6,Python Programming,93,Cloud Computing,84,Cyber Security,54,AI Fundamentals,45,Statistics,66,342,68.4,Pass
+231445,Kabir Mehta,kabir445,pass123,Data Science,3,Machine Learning,49,Data Mining,95,Big Data,67,IoT Systems,62,Project Management,85,358,71.6,Pass
+231446,Anaya Mehta,anaya446,pass123,Computer Engineering,4,Data Structures,56,DBMS,55,Computer Networks,80,Microprocessor,79,Mathematics,53,323,64.6,Pass
+231447,Vedant Mehta,vedant447,pass123,Information Technology,5,Java Programming,63,Operating Systems,66,Software Engineering,93,Web Technology,45,Environmental Studies,72,339,67.8,Pass
+231448,Isha Mehta,isha448,pass123,Electronics,6,Digital Communication,70,Embedded Systems,77,Control Systems,55,Power Electronics,62,Industrial Management,91,355,71,Pass
+231449,Nikhil Mehta,nikhil449,pass123,Artificial Intelligence,3,Python Programming,77,Cloud Computing,88,Cyber Security,68,AI Fundamentals,79,Statistics,59,371,74.2,Pass
+231450,Mira Mehta,mira450,pass123,Data Science,4,Machine Learning,84,Data Mining,48,Big Data,81,IoT Systems,45,Project Management,78,336,67.2,Pass
+231451,Aditya Mehta,aditya451,pass123,Computer Engineering,5,Data Structures,91,DBMS,59,Computer Networks,94,Microprocessor,62,Mathematics,46,352,70.4,Pass
+231452,Saanvi Mehta,saanvi452,pass123,Information Technology,6,Java Programming,47,Operating Systems,70,Software Engineering,56,Web Technology,79,Environmental Studies,65,317,63.4,Pass
+231453,Om Mehta,om453,pass123,Electronics,3,Digital Communication,54,Embedded Systems,81,Control Systems,69,Power Electronics,45,Industrial Management,84,333,66.6,Pass
+231454,Kavya Mehta,kavya454,pass123,Artificial Intelligence,4,Python Programming,61,Cloud Computing,92,Cyber Security,82,AI Fundamentals,62,Statistics,52,349,69.8,Pass
+231455,Yash Mehta,yash455,pass123,Data Science,5,Machine Learning,68,Data Mining,52,Big Data,95,IoT Systems,79,Project Management,71,365,73,Pass
+231456,Tara Mehta,tara456,pass123,Computer Engineering,6,Data Structures,75,DBMS,63,Computer Networks,57,Microprocessor,45,Mathematics,90,330,66,Pass
+231457,Arjun Mehta,arjun457,pass123,Information Technology,3,Java Programming,82,Operating Systems,74,Software Engineering,70,Web Technology,62,Environmental Studies,58,346,69.2,Pass
+231458,Reva Mehta,reva458,pass123,Electronics,4,Digital Communication,89,Embedded Systems,85,Control Systems,83,Power Electronics,79,Industrial Management,77,413,82.6,Pass
+231459,Vivaan Mehta,vivaan459,pass123,Artificial Intelligence,5,Python Programming,45,Cloud Computing,45,Cyber Security,45,AI Fundamentals,45,Statistics,45,225,45,Pass
+231460,Myra Mehta,myra460,pass123,Data Science,6,Machine Learning,52,Data Mining,56,Big Data,58,IoT Systems,62,Project Management,64,292,58.4,Pass
+231461,Aarav Joshi,aarav461,pass123,Computer Engineering,3,Data Structures,59,DBMS,67,Computer Networks,71,Microprocessor,79,Mathematics,83,359,71.8,Pass
+231462,Diya Joshi,diya462,pass123,Information Technology,4,Java Programming,66,Operating Systems,78,Software Engineering,84,Web Technology,45,Environmental Studies,51,324,64.8,Pass
+231463,Rohan Joshi,rohan463,pass123,Electronics,5,Digital Communication,73,Embedded Systems,89,Control Systems,46,Power Electronics,62,Industrial Management,70,340,68,Pass
+231464,Sneha Joshi,sneha464,pass123,Artificial Intelligence,6,Python Programming,80,Cloud Computing,49,Cyber Security,59,AI Fundamentals,79,Statistics,89,356,71.2,Pass
+231465,Kabir Joshi,kabir465,pass123,Data Science,3,Machine Learning,87,Data Mining,60,Big Data,72,IoT Systems,45,Project Management,57,321,64.2,Pass
+231466,Anaya Joshi,anaya466,pass123,Computer Engineering,4,Data Structures,94,DBMS,71,Computer Networks,85,Microprocessor,62,Mathematics,76,388,77.6,Pass
+231467,Vedant Joshi,vedant467,pass123,Information Technology,5,Java Programming,50,Operating Systems,82,Software Engineering,47,Web Technology,79,Environmental Studies,95,353,70.6,Pass
+231468,Isha Joshi,isha468,pass123,Electronics,6,Digital Communication,57,Embedded Systems,93,Control Systems,60,Power Electronics,45,Industrial Management,63,318,63.6,Pass
+231469,Nikhil Joshi,nikhil469,pass123,Artificial Intelligence,3,Python Programming,64,Cloud Computing,53,Cyber Security,73,AI Fundamentals,62,Statistics,82,334,66.8,Pass
+231470,Mira Joshi,mira470,pass123,Data Science,4,Machine Learning,71,Data Mining,64,Big Data,86,IoT Systems,79,Project Management,50,350,70,Pass
+231471,Aditya Joshi,aditya471,pass123,Computer Engineering,5,Data Structures,78,DBMS,75,Computer Networks,48,Microprocessor,45,Mathematics,69,315,63,Pass
+231472,Saanvi Joshi,saanvi472,pass123,Information Technology,6,Java Programming,85,Operating Systems,86,Software Engineering,61,Web Technology,62,Environmental Studies,88,382,76.4,Pass
+231473,Om Joshi,om473,pass123,Electronics,3,Digital Communication,92,Embedded Systems,46,Control Systems,74,Power Electronics,79,Industrial Management,56,347,69.4,Pass
+231474,Kavya Joshi,kavya474,pass123,Artificial Intelligence,4,Python Programming,48,Cloud Computing,57,Cyber Security,87,AI Fundamentals,45,Statistics,75,312,62.4,Pass
+231475,Yash Joshi,yash475,pass123,Data Science,5,Machine Learning,55,Data Mining,68,Big Data,49,IoT Systems,62,Project Management,94,328,65.6,Pass
+231476,Tara Joshi,tara476,pass123,Computer Engineering,6,Data Structures,62,DBMS,79,Computer Networks,62,Microprocessor,79,Mathematics,62,344,68.8,Pass
+231477,Arjun Joshi,arjun477,pass123,Information Technology,3,Java Programming,69,Operating Systems,90,Software Engineering,75,Web Technology,45,Environmental Studies,81,360,72,Pass
+231478,Reva Joshi,reva478,pass123,Electronics,4,Digital Communication,76,Embedded Systems,50,Control Systems,88,Power Electronics,62,Industrial Management,49,325,65,Pass
+231479,Vivaan Joshi,vivaan479,pass123,Artificial Intelligence,5,Python Programming,83,Cloud Computing,61,Cyber Security,50,AI Fundamentals,79,Statistics,68,341,68.2,Pass
+231480,Myra Joshi,myra480,pass123,Data Science,6,Machine Learning,90,Data Mining,72,Big Data,63,IoT Systems,45,Project Management,87,357,71.4,Pass
+231481,Aarav Khan,aarav481,pass123,Computer Engineering,3,Data Structures,46,DBMS,83,Computer Networks,76,Microprocessor,62,Mathematics,55,322,64.4,Pass
+231482,Diya Khan,diya482,pass123,Information Technology,4,Java Programming,53,Operating Systems,94,Software Engineering,89,Web Technology,79,Environmental Studies,74,389,77.8,Pass
+231483,Rohan Khan,rohan483,pass123,Electronics,5,Digital Communication,60,Embedded Systems,54,Control Systems,51,Power Electronics,45,Industrial Management,93,303,60.6,Pass
+231484,Sneha Khan,sneha484,pass123,Artificial Intelligence,6,Python Programming,67,Cloud Computing,65,Cyber Security,64,AI Fundamentals,62,Statistics,61,319,63.8,Pass
+231485,Kabir Khan,kabir485,pass123,Data Science,3,Machine Learning,74,Data Mining,76,Big Data,77,IoT Systems,79,Project Management,80,386,77.2,Pass
+231486,Anaya Khan,anaya486,pass123,Computer Engineering,4,Data Structures,81,DBMS,87,Computer Networks,90,Microprocessor,45,Mathematics,48,351,70.2,Pass
+231487,Vedant Khan,vedant487,pass123,Information Technology,5,Java Programming,88,Operating Systems,47,Software Engineering,52,Web Technology,62,Environmental Studies,67,316,63.2,Pass
+231488,Isha Khan,isha488,pass123,Electronics,6,Digital Communication,95,Embedded Systems,58,Control Systems,65,Power Electronics,79,Industrial Management,86,383,76.6,Pass
+231489,Nikhil Khan,nikhil489,pass123,Artificial Intelligence,3,Python Programming,51,Cloud Computing,69,Cyber Security,78,AI Fundamentals,45,Statistics,54,297,59.4,Pass
+231490,Mira Khan,mira490,pass123,Data Science,4,Machine Learning,58,Data Mining,80,Big Data,91,IoT Systems,62,Project Management,73,364,72.8,Pass
+231491,Aditya Khan,aditya491,pass123,Computer Engineering,5,Data Structures,65,DBMS,91,Computer Networks,53,Microprocessor,79,Mathematics,92,380,76,Pass
+231492,Saanvi Khan,saanvi492,pass123,Information Technology,6,Java Programming,72,Operating Systems,51,Software Engineering,66,Web Technology,45,Environmental Studies,60,294,58.8,Pass
+231493,Om Khan,om493,pass123,Electronics,3,Digital Communication,79,Embedded Systems,62,Control Systems,79,Power Electronics,62,Industrial Management,79,361,72.2,Pass
+231494,Kavya Khan,kavya494,pass123,Artificial Intelligence,4,Python Programming,86,Cloud Computing,73,Cyber Security,92,AI Fundamentals,79,Statistics,47,377,75.4,Pass
+231495,Yash Khan,yash495,pass123,Data Science,5,Machine Learning,93,Data Mining,84,Big Data,54,IoT Systems,45,Project Management,66,342,68.4,Pass
+231496,Tara Khan,tara496,pass123,Computer Engineering,6,Data Structures,49,DBMS,95,Computer Networks,67,Microprocessor,62,Mathematics,85,358,71.6,Pass
+231497,Arjun Khan,arjun497,pass123,Information Technology,3,Java Programming,56,Operating Systems,55,Software Engineering,80,Web Technology,79,Environmental Studies,53,323,64.6,Pass
+231498,Reva Khan,reva498,pass123,Electronics,4,Digital Communication,63,Embedded Systems,66,Control Systems,93,Power Electronics,45,Industrial Management,72,339,67.8,Pass
+231499,Vivaan Khan,vivaan499,pass123,Artificial Intelligence,5,Python Programming,70,Cloud Computing,77,Cyber Security,55,AI Fundamentals,62,Statistics,91,355,71,Pass
+231500,Myra Khan,myra500,pass123,Data Science,6,Machine Learning,77,Data Mining,88,Big Data,68,IoT Systems,79,Project Management,59,371,74.2,Pass
